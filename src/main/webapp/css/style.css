@@ -1,0 +1,99 @@
+/* 🔹 Table Container */
+#ticket-table {
+    margin-top: 10px;
+}
+
+/* 🔹 Tabulator Base */
+.tabulator {
+    font-size: 12px;
+    border: 1px solid #dcdcdc;
+    border-radius: 4px;
+}
+
+/* 🔹 Header Styling (Blue like image) */
+.tabulator .tabulator-header {
+    background-color: #3b6db3;
+    color: #000;
+    font-weight: bold;
+    height: 32px;
+    
+}
+
+/* Header cells */
+.tabulator .tabulator-col {
+    text-align: center;
+    border-right: 1px solid #2c5282;
+}
+
+/* 🔹 Row Styling */
+.tabulator .tabulator-row {
+    height: 35px;
+}
+
+/* Alternate row color */
+.tabulator .tabulator-row:nth-child(even) {
+    background-color: #f7f9fc;
+}
+
+/* Hover effect */
+.tabulator .tabulator-row:hover {
+    background-color: #e6f0ff;
+}
+
+/* 🔹 Cell Styling */
+.tabulator .tabulator-cell {
+    padding: 6px;
+    border-right: 1px solid #eee;
+    vertical-align: middle;
+}
+
+/* Center align specific columns */
+.tabulator-cell[tabulator-field="request_status"],
+.tabulator-cell[tabulator-field="closed_at"] {
+    text-align: center;
+}
+
+/* 🔹 Status Icons (like ticks/cross) */
+.status-open {
+    color: orange;
+    font-weight: bold;
+}
+
+.status-closed {
+    color: green;
+    font-weight: bold;
+}
+
+/* 🔹 Optional Button Style (like Deactivate) */
+.action-btn {
+    background-color: #e74c3c;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.action-btn:hover {
+    background-color: #c0392b;
+}
+
+
+/* 🔹 Status Icons like AEGIS */
+.status-success {
+    color: #28a745;   /* green */
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.status-fail {
+    color: #dc3545;   /* red */
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.status-pending {
+    color: #f39c12;   /* orange */
+    font-size: 16px;
+    font-weight: bold;
+}
